@@ -1,0 +1,292 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mohamed Alaa Gaith Portfolio Design System */
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    
+    /* Tech Blue Palette */
+    --primary: 214 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 214 100% 97%;
+    
+    /* Accent Colors */
+    --accent: 193 100% 50%;
+    --accent-foreground: 0 0% 100%;
+    --accent-glow: 193 100% 85%;
+    
+    /* Professional Grays */
+    --secondary: 210 20% 96%;
+    --secondary-foreground: 222.2 84% 4.9%;
+    
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    
+    /* Tech Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(214 100% 50%), hsl(193 100% 50%));
+    --gradient-hero: linear-gradient(135deg, hsl(214 100% 50% / 0.1), hsl(193 100% 50% / 0.1));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 20% 98%));
+    
+    /* Shadows & Effects */
+    --shadow-tech: 0 10px 40px -10px hsl(214 100% 50% / 0.2);
+    --shadow-card: 0 4px 20px -4px hsl(222.2 84% 4.9% / 0.1);
+    --shadow-glow: 0 0 30px hsl(193 100% 50% / 0.3);
+    
+    /* Animation Timings */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-elegant: all 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Enhanced Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(214 100% 50% / 0.3);
+    --shadow-glow: 0 0 40px hsl(193 100% 50% / 0.4);
+    
+    /* UI Components */
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 214 100% 50%;
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Deep Navy Background */
+    --background: 214 100% 8%;
+    --foreground: 0 0% 100%;
+
+    --card: 214 80% 12%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 214 80% 12%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Electric Blue Primary */
+    --primary: 214 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Dark Navy Secondary */
+    --secondary: 214 60% 15%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 214 40% 20%;
+    --muted-foreground: 0 0% 70%;
+
+    /* Bright Electric Blue Accent */
+    --accent: 193 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 40% 20%;
+    --input: 214 40% 20%;
+    --ring: 214 100% 50%;
+    
+    /* Dark Mode Gradients */
+    --gradient-card: linear-gradient(145deg, hsl(214 80% 12%), hsl(214 60% 15%));
+    --gradient-hero: linear-gradient(135deg, hsl(214 100% 8% / 0.9), hsl(214 80% 12% / 0.8));
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Portfolio Specific Components */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+  
+  .card-gradient {
+    background: var(--gradient-card);
+  }
+  
+  .tech-shadow {
+    box-shadow: var(--shadow-tech);
+  }
+  
+  .card-shadow {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .glow-effect {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+  
+  /* Hover Effects */
+  .hover-lift {
+    transition: var(--transition-elegant);
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: var(--shadow-elegant);
+  }
+  
+  .hover-scale {
+    transition: var(--transition-smooth);
+  }
+  
+  .hover-scale:hover {
+    transform: scale(1.05);
+  }
+  
+  .hover-rotate {
+    transition: var(--transition-elegant);
+  }
+  
+  .hover-rotate:hover {
+    transform: rotate(5deg) scale(1.05);
+  }
+  
+  .hover-glow:hover {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  /* Advanced Animation Classes */
+  .drop-animation {
+    animation: drop-in 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  
+  .icon-drop {
+    animation: drop-in 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  
+  .icon-bounce {
+    animation: icon-bounce 2s infinite;
+  }
+  
+  .section-slide-left {
+    animation: slide-in-left 0.8s ease-out;
+  }
+  
+  .section-slide-right {
+    animation: slide-in-right 0.8s ease-out;
+  }
+  
+  .fade-slide-up {
+    animation: fade-slide-up 0.7s ease-out;
+  }
+  
+  .fade-slide-down {
+    animation: fade-slide-down 0.7s ease-out;
+  }
+  
+  .zoom-in-animation {
+    animation: zoom-in 0.5s ease-out;
+  }
+  
+  .rotate-in-animation {
+    animation: rotate-in 0.8s ease-out;
+  }
+  
+  /* Stagger Animations for Multiple Elements */
+  .stagger-drop:nth-child(1) {
+    animation: drop-in 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    animation-delay: 0s;
+  }
+  
+  .stagger-drop:nth-child(2) {
+    animation: drop-in 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    animation-delay: 0.1s;
+  }
+  
+  .stagger-drop:nth-child(3) {
+    animation: drop-in 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    animation-delay: 0.2s;
+  }
+  
+  .stagger-drop:nth-child(4) {
+    animation: drop-in 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    animation-delay: 0.3s;
+  }
+  
+  .stagger-drop:nth-child(5) {
+    animation: drop-in 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    animation-delay: 0.4s;
+  }
+  
+  .stagger-drop:nth-child(6) {
+    animation: drop-in 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    animation-delay: 0.5s;
+  }
+  
+  /* Enhanced Card Effects */
+  .card-gradient {
+    background: var(--gradient-card);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsl(var(--border) / 0.2);
+    transition: var(--transition-elegant);
+  }
+  
+  .card-shadow {
+    box-shadow: var(--shadow-card);
+    transition: var(--transition-elegant);
+  }
+  
+  .card-shadow:hover {
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-8px) scale(1.02);
+  }
+  
+  .tech-shadow {
+    box-shadow: var(--shadow-tech);
+    transition: var(--transition-smooth);
+  }
+  
+  .tech-shadow:hover {
+    box-shadow: var(--shadow-elegant);
+    transform: translateY(-4px);
+  }
+}
