@@ -23,9 +23,13 @@ export const Hero = () => {
             </span>
           </h1>
           
-          <h2 className="text-xl md:text-2xl lg:text-3xl text-foreground/80 mb-8 font-light fade-slide-up">
-            IoT & Data Science Engineer | Python & Power BI Enthusiast
-          </h2>
+          <h2 className="text-xl md:text-2xl lg:text-3xl text-foreground/80 mb-2 font-light fade-slide-up">
+  IoT & Data Science Engineer | Python & Power BI Enthusiast
+</h2>
+<p className="text-base md:text-lg text-foreground/60 italic mb-6 fade-slide-up">
+  I transform IoT data into smart solutions that save resources and accelerate decision-making.
+</p>
+
           
           <div className="flex flex-wrap justify-center items-center gap-6 mb-12 text-foreground/70 fade-slide-down">
             <div className="flex items-center gap-2 stagger-drop">
